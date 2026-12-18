@@ -65,7 +65,6 @@ Nesse momento, me encontro desenvolvendo minhas habilidades em programação e e
 
 <table>
 <tr>
-
 <td width="100%" valign="top">
 
 ### Projeto 01
@@ -79,7 +78,8 @@ Programa, em linguagem C, para receber os dados de utilização dos laboratório
 [ Ver projeto → ](https://github.com/viistanzid/Sistema-de-Monitoramento-de-Ocupa-o-e-Desempenho-de-Laborat-rios.git)
 
 </td>
-
+</tr>
+<tr>
 <td width="100%" valign="top">
 
 ### Projeto 02
@@ -93,11 +93,12 @@ Programa em C que recebe uma posição inicial entre 0 e 100 e procura o número
 [ Ver projeto → ](https://github.com/viistanzid/Sistema-de-Monitoramento-de-Ocupa-o-e-Desempenho-de-Laborat-rios.git)
 
 </td>
-
 </tr>
 </table>
 
 </div>
+
+
 
 # Objetivos Atuais
 
