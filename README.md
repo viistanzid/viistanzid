@@ -76,7 +76,7 @@ Programa, em linguagem C, para receber os dados de utilização dos laboratório
 
 `C` `Dados`
 
-[ Ver projeto → ](https://github.com/SEU-USUARIO/PROJETO)
+[ Ver projeto → ](https://github.com/viistanzid/Sistema-de-Monitoramento-de-Ocupa-o-e-Desempenho-de-Laborat-rios.git)
 
 </td>
 
