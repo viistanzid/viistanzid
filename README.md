@@ -94,7 +94,8 @@ Programa em C que recebe uma posição inicial entre 0 e 100 e procura o número
 
 </td>
 
-<td width="100%" valign="top">)
+</tr>
+</table>
 
 </div>
 
@@ -132,7 +133,7 @@ Programa em C que recebe uma posição inicial entre 0 e 100 e procura o número
 <a href="mailto:vitoriastanzianiduarte@gmail.com">
 <img src="https://img.shields.io/badge/Email-C084FC?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
+</div>
 </div>
 
 <br>
