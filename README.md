@@ -88,7 +88,7 @@ Programa, em linguagem C, para receber os dados de utilização dos laboratório
 
 Programa em C que recebe uma posição inicial entre 0 e 100 e procura o número primo mais próximo, aplicando as operações de somar 2 e subtrair 5. É utilizado o algoritmo de busca em profundidade iterativa com uma pilha que aumenta o limite de profundidade aos poucos. Assim, o primeiro primo encontrado é alcançado com o menor número de ações.
 
-`C` `Dados`
+`C` `Dados` `Inteligência Artificial` ``
 
 [ Ver projeto → ](https://github.com/viistanzid/Sistema-de-Monitoramento-de-Ocupa-o-e-Desempenho-de-Laborat-rios.git)
 
@@ -98,6 +98,21 @@ Programa em C que recebe uma posição inicial entre 0 e 100 e procura o número
 
 </div>
 
+### Projeto 03
+
+**Jogo 8-Puzzle com Algoritmo de Busca A***
+
+Programa em C que embaralha um tabuleiro 3x3 do 8-Puzzle em cinco níveis de dificuldade e o resolve automaticamente com o algoritmo de busca A*. O custo de cada movimento é o valor da peça movida, e a heurística é a distância de Manhattan ponderada pelo valor da peça. O programa mostra os estados visitados, os custos e o tempo de execução.
+
+`C` `Dados` `Inteligência Artificial` `Busca` `A*`
+
+[ Ver projeto → ](https://github.com/viistanzid/Jogo-8-Puzzle-com-Algoritmo-de-Busca-A-.git)
+
+</td>
+</tr>
+</table>
+
+</div>
 
 
 # Objetivos Atuais
