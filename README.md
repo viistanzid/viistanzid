@@ -96,7 +96,7 @@ Programa em C que recebe uma posição inicial entre 0 e 100 e procura o número
 
 <td width="100%" valign="top">)
 
-
+</div>
 
 # Objetivos Atuais
 
