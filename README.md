@@ -82,7 +82,31 @@ Programa, em linguagem C, para receber os dados de utilização dos laboratório
 
 <td width="100%" valign="top">
 
+### Projeto 02
 
+**Sistema de Monitoramento de Ocupação e Desempenho de Laboratórios**
+
+Programa, em linguagem C, para receber os dados de utilização dos laboratórios durante uma determinada quantidade de dias e, posteriormente, gerar indicadores que auxiliem a coordenação na identificação de dias de maior ocupação, laboratórios subutilizados e situações que necessitem de atenção.
+
+`C` `Dados`
+
+[ Ver projeto → ](### Projeto 01
+
+**Busca de Número Primo com Aprofundamento Iterativo**
+
+Programa em C que recebe uma posição inicial entre 0 e 100 e procura o número primo mais próximo, aplicando as operações de somar 2 e subtrair 5. É utilizado o algoritmo de busca em profundidade iterativa com uma pilha que aumenta o limite de profundidade aos poucos. Assim, o primeiro primo encontrado é alcançado com o menor número de ações.
+
+`C` `Dados`
+
+[ Ver projeto → ](https://github.com/viistanzid/Sistema-de-Monitoramento-de-Ocupa-o-e-Desempenho-de-Laborat-rios.git)
+
+</td>
+
+<td width="100%" valign="top">)
+
+</td>
+
+<td width="100%" valign="top">
 
 # Objetivos Atuais
 
